@@ -12,7 +12,9 @@ export class Lek {
     render() {
         const div = document.createElement("div");
         div.className = "lek";
-        div.textContent = "Nazwa: " + this.nazwa + " ilość: " + this.ilosc + " data: " + this.dataWaznosci;
+        const opisLeku = document.createElement("label");
+        opisLeku.textContent = "Nazwa: " + this.nazwa + "Ilosc: " + this.ilosc + "Data waznosci: " + this.dataWaznosci;
+        div.appendChild(opisLeku);
         return div;
     }
 }
