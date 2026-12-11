@@ -9,6 +9,8 @@
 </head>
 <body class="bg-light m-3">
     <h1>Domowa apteczka</h1>
+        <!-- SEKCJA: Formularz -->
+    <!-- Formularz umożliwia wpisanie nazwy leku, jego ilości oraz daty ważności -->
     <div class="shadow p-2 mb-3 bg-white d-flex gap-3" id="box1">
         <div class="d-flex flex-column mt-2" id="nazwaDiv">
             <label>Nazwa Leku</label>
@@ -24,9 +26,13 @@
         </div>
         <button class="btn btn-primary align-self-end d-flex h75" id="dodajButton">Dodaj</button>
     </div>
-    <div id="komunikat">
+        <!-- SEKCJA: Komunikaty -->
+    <!-- Miejsce wyświetlania błędów walidacji formularza. -->
+    <div id="komunikat" class="alert alert-danger" role="alert">
         <label id="lblKomunikat"></label>
     </div>
+        <!-- SEKCJA: Lista -->
+    <!-- Tutaj wyświetlane są dodane leki wraz z ich danymi, statusem ważności oraz przyciskiem umożliwiającym usunięcie. -->
     <div id="box2">
         <div id="listaLekow">
 
